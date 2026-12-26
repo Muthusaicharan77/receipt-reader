@@ -1,0 +1,21 @@
+{
+  "train_photos": 33,
+  "held_out_photos": 10,
+  "epochs": 12,
+  "seed": 0,
+  "mAP50": 0.47056033630121064,
+  "AP50": {
+    "shop": 0.5166666666666667,
+    "item": 0.3873179360999223,
+    "date_time": 0.05047582304526749,
+    "total": 0.4733412556941968,
+    "receipt": 0.925
+  },
+  "held_out_boxes": {
+    "shop": 10,
+    "item": 90,
+    "date_time": 9,
+    "total": 10,
+    "receipt": 5
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+output/
+*.xlsx
+*.pth
+# receipts are personal: keep the training photos and annotations local
+/data
+*:Zone.Identifier
